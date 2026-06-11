@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "mcp__Claude_in_Chrome__tabs_context_mcp",
-      "mcp__Claude_Preview__preview_start",
-      "PowerShell(Get-Process -Name \"node\" -ErrorAction SilentlyContinue | Where-Object { $_.CommandLine -match \"server.js\" } | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep 1; Write-Output \"stopped\")"
-    ]
-  }
-}
